@@ -2,6 +2,10 @@
 
 int main()
 {
-  init_server();
+  t_socket _socket;
+
+  init_server(&_socket);
+  handle_conn(&_socket);
+
   return (0);
 }
